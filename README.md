@@ -14,7 +14,7 @@ Système RAG qui, pour une question posée sur un article de recherche en NLP, r
 | `TP_RAG_Jeridi_Sianard_TalaTemi.ipynb` | Notebook complet avec les sorties, qui reproduit la soumission finale |
 | `Rapport_RAG_Jeridi_Sianard_TalaTemi.pdf` | Rapport (2 pages), lisible directement sur GitHub |
 | `Rapport_RAG_Jeridi_Sianard_TalaTemi.docx` | Rapport, version Word |
-| `docs/architecture.png` | Schéma d'architecture |
+| `architecture.png` | Schéma d'architecture |
 
 ## Résultats
 
@@ -29,7 +29,7 @@ Score = 0,5 × Answer-F1 + 0,5 × Evidence-F1. Le détail de chaque expérience 
 
 ## Architecture
 
-![Architecture](docs/architecture.png)
+![Architecture](architecture.png)
 
 1. **Recherche des passages** : BM25 + bi-encodeur `BAAI/bge-small-en-v1.5`, puis classement par un cross-encodeur `BAAI/bge-reranker-v2-m3` affiné sur `train`.
 2. **Génération** : `Qwen/Qwen2.5-3B-Instruct` affiné par LoRA sur `train`, contexte de 2 600 tokens au plus, consigne de réponse courte. Six réponses échantillonnées, choix final par vote MBR.
