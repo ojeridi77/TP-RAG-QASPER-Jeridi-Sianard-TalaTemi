@@ -40,7 +40,7 @@ Score = 0,5 × Answer-F1 + 0,5 × Evidence-F1. Le détail de chaque expérience 
 ## Reproduire
 
 1. Ouvrir le notebook sur Kaggle avec la compétition `tp-rag-m-2-esiea` en Input.
-2. Activer 2 GPU T4 et Internet (téléchargement des poids de modèles uniquement).
-3. Tout exécuter. L'exécution complète enregistrée a pris environ 8 h et produit `submission.csv` (601 prédictions).
+2. Activer un GPU (16 Go, T4 ou P100) et Internet (téléchargement des poids de modèles uniquement). L'exécution enregistrée utilise 2 GPU T4 (`MAX_GPUS = 2`), mais chaque modèle tient sur un seul GPU de 16 Go : le second sert seulement à paralléliser. Pour un seul GPU, mettre `MAX_GPUS = 1` dans la première cellule (ou la variable d'environnement `MAX_GPUS=1`). Les entraînements étant limités en temps, ils font alors moins de pas : l'exécution prend environ 11 h et les scores peuvent être un peu plus bas.
+3. Tout exécuter. L'exécution complète enregistrée (2 GPU T4) a pris environ 8 h et produit `submission.csv` (601 prédictions).
 
 Pour un test rapide de bout en bout (20 questions, quelques minutes) : variable d'environnement `DRY_RUN=1`, ou mettre `DRY_RUN = True` dans la première cellule de code.
