@@ -3,6 +3,7 @@
 Master 2 NLP, ESIEA. Compétition Kaggle privée `tp-rag-m-2-esiea`.
 
 **Groupe :** Oualid Jeridi, Ethan Sianard, Loïc Tala Temi
+
 **Équipe Kaggle :** HackerRag
 
 Système RAG qui, pour une question posée sur un article de recherche en NLP, retrouve les paragraphes utiles de l'article, génère une réponse courte avec un LLM open-weights (≤ 4 milliards de paramètres) et renvoie les identifiants des paragraphes cités comme preuves. Données dérivées de QASPER (Dasigi et al., NAACL 2021, CC BY 4.0).
